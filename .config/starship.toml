@@ -16,7 +16,7 @@ add_newline = false
 
 # Current directory
 [directory]
-style = "bold white"
+style = "bold #7A8B9A"
 truncation_length = 3
 truncate_to_repo = false
 read_only = " "
@@ -67,7 +67,7 @@ style = "bright-black"
 
 # Prompt arrow
 [character]
-success_symbol = "[❯](white)"
-error_symbol = "[❯](bold white)"
+success_symbol = "[❯](bold #B8653A)"
+error_symbol = "[❯](bold #B8653A)"
 vimcmd_symbol = "[❮](white)"
 
